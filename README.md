@@ -32,6 +32,9 @@ gitgud.io/aeroshell/{aeroshell-kwin-components,smod}
 
 Custom merge of store.kde.org/p/2217481 and 2219170
 
+## Forked Kvantum projects (source)
+store.kde.org/p/2217481
+store.kde.org/p/2219170
 
 ## License
 
