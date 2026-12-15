@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=KvAquaDark3GTK
+Comment=GTK3/GTK4 port of KvAquaDark3 Kvantum theme (Dark Glass, Aqua Pill Buttons, Recessed Toolbar Buttons, Dark Turquoise Hover, Sharp Window Corners)
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=KvAquaDark3GTK
+MetacityTheme=KvAquaDark3GTK
+IconTheme=breeze-dark
+CursorTheme=breeze_cursors
+ButtonLayout=close,minimize,maximize:menu
